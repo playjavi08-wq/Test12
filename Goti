@@ -1,3 +1,4 @@
+#EXTM3U
 
 #EXTINF:0 tvg-id="TigoSports1.py" tvg-name="Tigo Sports 1" tvg-logo="https://i.ibb.co/n41kgCX/Tigo-Sports-2025.png" group-title="Paraguay",Tigo Sports 1
 http://181.41.199.49:8000/play/a0c8/index.m3u8
