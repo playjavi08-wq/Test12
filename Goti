@@ -3,7 +3,7 @@
 http://181.41.199.49:8000/play/a0c8/index.m3u8
 
 #EXTINF:0 tvg-id="TigoSports2.py" tvg-name="Tigo Sports 2" tvg-logo="https://i.ibb.co/n41kgCX/Tigo-Sports-2025.png" group-title="Paraguay",Tigo Sports 2
-http://181.41.199.49:8000/play/a0c7/index.m3u8
+http://181.41.199.49:8000/play/a0c9/index.m3u8
 
 #EXTINF:0 tvg-id="TigoSports3.py" tvg-name="Tigo Sports 3" tvg-logo="https://i.ibb.co/n41kgCX/Tigo-Sports-2025.png" group-title="Paraguay",Tigo Sports 3
 http://181.41.199.49:8000/play/a0hd/index.m3u8
